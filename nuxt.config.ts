@@ -17,6 +17,9 @@ export default defineNuxtConfig({
       meta: [
         { name: 'description', content: 'Browse, filter, and explore SpaceX launches' }
       ],
+      link: [
+        { rel: 'icon', type: 'image/png', href: '/spacexlogo.png' }
+      ]
     }
   }
 })
